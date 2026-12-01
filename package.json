@@ -29,7 +29,7 @@
     "@tmi.js/chat": "^0.8.0",
     "@videojs/hlsjs-video": "10.1.0",
     "@videojs/html": "10.1.0",
-    "@vueuse/core": "^15.0.0",
+    "@vueuse/core": "^15.1.0",
     "@vueuse/nuxt": "^15.1.0",
     "nuxt": "^4.7.0",
     "pinia": "^4.1.0",
