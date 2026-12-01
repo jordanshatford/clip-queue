@@ -11,7 +11,7 @@ vi.mock('#paraglide/messages', () => ({
 
 describe('utils/commands/booleanish_arg', () => {
   it('returns translated on/off values', () => {
-    expect(booleanish_arg()).toBe('on|off')
+    expect(booleanish_arg()).toBe('On|Off')
   })
 })
 
