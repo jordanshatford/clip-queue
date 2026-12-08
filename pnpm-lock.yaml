@@ -198,11 +198,11 @@ importers:
         specifier: ^0.8.0
         version: 0.8.0
       '@videojs/hlsjs-video':
-        specifier: 10.7.0
-        version: 10.7.0
+        specifier: 10.7.1
+        version: 10.7.1
       '@videojs/html':
         specifier: 10.7.1
-        version: 10.7.1(@videojs/hlsjs-video@10.7.0)
+        version: 10.7.1(@videojs/hlsjs-video@10.7.1)
       '@vueuse/core':
         specifier: ^15.1.0
         version: 15.1.0(vue@3.5.46(typescript@6.0.3))
@@ -2824,8 +2824,8 @@ packages:
   '@videojs/element@10.7.1':
     resolution: {integrity: sha512-mLoXKF8SAKhkFIOGZLmZ7vbtMD/T8PeXBIP1igh0FfuEU4xq3AK0pevf5n2y6jVdhnHdr8tENYawk/RaqEEwIA==}
 
-  '@videojs/hlsjs-video@10.7.0':
-    resolution: {integrity: sha512-GMjV99UMxWBESE+tX6BMqURpT0V7Q+lIbPg3LTOOaz49BekkVQ5id2uA+Ayyua6wbrVoN/yQA4qC1OsRgTvPyg==}
+  '@videojs/hlsjs-video@10.7.1':
+    resolution: {integrity: sha512-iVOIfp3TfhzsARo0jB7d5lC8K2LHj6pYF09dBTjLOCYDjYroD9/jykGHRA/838Xko3DHnYWeuEylNb9UJ/JwDA==}
 
   '@videojs/html@10.7.1':
     resolution: {integrity: sha512-4ZWWHDjfx85IDke7V1bPLhE480zOfd8Hau2n1W+44nRprpgjsRHBF55BmKeiPxkmSKyHMuHRn/0e3rW8tCG7tw==}
@@ -2892,20 +2892,11 @@ packages:
       '@videojs/youtube-video':
         optional: true
 
-  '@videojs/media@10.7.0':
-    resolution: {integrity: sha512-A2+Lg6KMIFAc7vU1Min2gS+tS5ChjYl3MOBrbmttfchBQgeVopVv9jll3lEMkO2zGo25TcmrbzoMaJRd+hvzFg==}
-
   '@videojs/media@10.7.1':
     resolution: {integrity: sha512-hR2zSbxhvgsDo+G8LLt6EK45YaNfg0QsUYjuUiZ1Zyl8YXVFKlOjgznEWIvOkO5syuEb15p+nqWpJJrV2q0yjw==}
 
-  '@videojs/native-hls-video@10.7.0':
-    resolution: {integrity: sha512-O2Q6KYd7H/MLm9NMB9ohavSTSfv583xLrVnSY6JtLWtvPR910Y5iPCXyMNp/58V0b0DU5e4QWtMiVNVCQDUrEg==}
-
   '@videojs/native-hls-video@10.7.1':
     resolution: {integrity: sha512-LOGBF5FMapZJ8mBuUoLvVCQzjjzB8sm/dIAREKeXuwm4ojB/eXllsA8QZVY6DLakNsnVkkGEHoBsjXYV0r1Z5A==}
-
-  '@videojs/spf@10.7.0':
-    resolution: {integrity: sha512-vN7cxIZ7OlV31mKZLSNhmpnmg/6DuTLkXZSbPjr38zC1nqMczU9+QM92dpJ5ikgJBvJ+dHHyx+pIhCcPm6LJcA==}
 
   '@videojs/spf@10.7.1':
     resolution: {integrity: sha512-7mGrc56AtJYexfQMpSvvYAj3sB3LQlNXbgEveHfotrx2engXGxKlR///I41T3qNVPOJ5lLJDCpHBKmzSpvh0dg==}
@@ -2920,9 +2911,6 @@ packages:
         optional: true
       react:
         optional: true
-
-  '@videojs/utils@10.7.0':
-    resolution: {integrity: sha512-jKO/wWaZzV5XmK7rgJW6qmubWMvZYax0CNdeRSRj+qEo565p5zWGBKIiGX0SXfSqOWG0ze419wHbkfntxo22Yw==}
 
   '@videojs/utils@10.7.1':
     resolution: {integrity: sha512-FNV9Q+8jLmIjnLN0WKOczzJn+5yxsK06+pMuf1z8CTwaLN8sOGVm3C7o+572uXrKOSuOz0+rVfaDvqz8XTayuw==}
@@ -9010,15 +8998,15 @@ snapshots:
       '@lit/context': 1.1.6
       '@videojs/utils': 10.7.1
 
-  '@videojs/hlsjs-video@10.7.0':
+  '@videojs/hlsjs-video@10.7.1':
     dependencies:
-      '@videojs/media': 10.7.0
-      '@videojs/native-hls-video': 10.7.0
-      '@videojs/spf': 10.7.0
-      '@videojs/utils': 10.7.0
+      '@videojs/media': 10.7.1
+      '@videojs/native-hls-video': 10.7.1
+      '@videojs/spf': 10.7.1
+      '@videojs/utils': 10.7.1
       hls.js: 1.7.4
 
-  '@videojs/html@10.7.1(@videojs/hlsjs-video@10.7.0)':
+  '@videojs/html@10.7.1(@videojs/hlsjs-video@10.7.1)':
     dependencies:
       '@videojs/core': 10.7.1(@videojs/element@10.7.1)
       '@videojs/element': 10.7.1
@@ -9028,37 +9016,19 @@ snapshots:
       '@videojs/store': 10.7.1(@videojs/element@10.7.1)
       '@videojs/utils': 10.7.1
     optionalDependencies:
-      '@videojs/hlsjs-video': 10.7.0
+      '@videojs/hlsjs-video': 10.7.1
     transitivePeerDependencies:
       - react
-
-  '@videojs/media@10.7.0':
-    dependencies:
-      '@videojs/utils': 10.7.0
 
   '@videojs/media@10.7.1':
     dependencies:
       '@videojs/utils': 10.7.1
-
-  '@videojs/native-hls-video@10.7.0':
-    dependencies:
-      '@videojs/media': 10.7.0
-      '@videojs/spf': 10.7.0
-      '@videojs/utils': 10.7.0
 
   '@videojs/native-hls-video@10.7.1':
     dependencies:
       '@videojs/media': 10.7.1
       '@videojs/spf': 10.7.1
       '@videojs/utils': 10.7.1
-
-  '@videojs/spf@10.7.0':
-    dependencies:
-      '@svta/cml-error-codes': 0.1.2(@svta/cml-utils@1.8.0)
-      '@svta/cml-utils': 1.8.0
-      '@videojs/media': 10.7.0
-      '@videojs/utils': 10.7.0
-      signal-polyfill: 0.2.3
 
   '@videojs/spf@10.7.1':
     dependencies:
@@ -9073,8 +9043,6 @@ snapshots:
       '@videojs/utils': 10.7.1
     optionalDependencies:
       '@videojs/element': 10.7.1
-
-  '@videojs/utils@10.7.0': {}
 
   '@videojs/utils@10.7.1': {}
 
