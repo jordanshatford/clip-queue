@@ -27,7 +27,7 @@
     "@pinia/nuxt": "1.0.3",
     "@tanstack/vue-table": "8.21.3",
     "@tmi.js/chat": "^0.8.0",
-    "@videojs/hlsjs-video": "10.7.0",
+    "@videojs/hlsjs-video": "10.7.1",
     "@videojs/html": "10.7.1",
     "@vueuse/core": "^15.1.0",
     "@vueuse/nuxt": "^15.1.0",
