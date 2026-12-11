@@ -42,7 +42,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@commitlint/types": "^21.3.0",
-    "@iconify-json/lucide": "^1.2.163",
+    "@iconify-json/lucide": "^1.2.164",
     "@iconify-json/simple-icons": "^1.2.105",
     "@inlang/paraglide-js": "3.2.2",
     "@nuxt/eslint": "^1.17.0",
