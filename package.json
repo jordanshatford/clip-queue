@@ -43,7 +43,7 @@
     "@commitlint/config-conventional": "^21.3.0",
     "@commitlint/types": "^21.3.0",
     "@iconify-json/lucide": "^1.2.164",
-    "@iconify-json/simple-icons": "^1.2.105",
+    "@iconify-json/simple-icons": "^1.2.106",
     "@inlang/paraglide-js": "3.5.0",
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/test-utils": "4.4.0",
