@@ -253,8 +253,8 @@ importers:
         specifier: 4.5.0
         version: 4.5.0(0975c053e437d9bbe1f9e4213929e49c)
       '@pinia/testing':
-        specifier: ^2.0.2
-        version: 2.0.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.48(typescript@6.0.3)))
+        specifier: ^2.0.3
+        version: 2.0.3(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.48(typescript@6.0.3)))
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -1747,10 +1747,10 @@ packages:
     peerDependencies:
       pinia: ^4.1.1
 
-  '@pinia/testing@2.0.2':
-    resolution: {integrity: sha512-Dfbng8WYNTeS2ufcg+cL/prWES95RVx8VIY5JITFl8c19vs4Fx0Gd/ufkBRDLhWlQXugSkZ1kwKSXJg1c+eTkw==}
+  '@pinia/testing@2.0.3':
+    resolution: {integrity: sha512-bPqbAvatjR1TVGOsSE0J6qda19DBmG5kCboWxzSkDdz1gOj8WW2FxwAASeNw8nvzxbsTF/ISt22aWRYlOECMMA==}
     peerDependencies:
-      pinia: '>=4.1.0'
+      pinia: '>=4.1.1'
 
   '@pnpm/deps.graph-sequencer@1100.0.1':
     resolution: {integrity: sha512-pOr5+q1fLYKwFN3LAJuGZEnfXDcQ73zqgDHMtGy+K+uIoUqyY+6MeDCWFwfu+4EFuq76I5EPFofoNAI+Bmmq4A==}
@@ -8056,7 +8056,7 @@ snapshots:
       - rolldown
       - unplugin
 
-  '@pinia/testing@2.0.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.48(typescript@6.0.3)))':
+  '@pinia/testing@2.0.3(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.48(typescript@6.0.3)))':
     dependencies:
       nostics: 1.4.0
       pinia: 4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.48(typescript@6.0.3))
