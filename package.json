@@ -25,7 +25,7 @@
   "dependencies": {
     "@nuxt/ui": "^4.13.3",
     "@pinia/nuxt": "1.0.4",
-    "@tanstack/vue-table": "8.21.3",
+    "@tanstack/vue-table": "9.3.5",
     "@tmi.js/chat": "^0.8.0",
     "@videojs/hlsjs-video": "10.9.0",
     "@videojs/html": "10.10.0",
